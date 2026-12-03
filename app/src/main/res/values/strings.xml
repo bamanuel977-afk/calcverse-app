@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Calcverse</string>
+    <string name="app_tagline">Simple to use. Powerful underneath.</string>
+    <string name="welcome_subtitle">Ready for your next calculation.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_calculate">Calculate</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_workspace">Workspace</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Navigate back</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_save">Save</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_calculate">Calculate</string>
+    <string name="action_solve">Solve</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_favorite">Toggle favorite</string>
+    <string name="action_search_placeholder">Search calculators and tools…</string>
+
+    <!-- Home -->
+    <string name="home_main_calc_title">Main Calculator</string>
+    <string name="home_main_calc_subtitle">Scientific, memory &amp; instant history</string>
+    <string name="home_favorites_title">Favorite Tools</string>
+    <string name="home_categories_title">Categories</string>
+    <string name="home_recent_title">Recent Calculations</string>
+    <string name="home_see_all">See all</string>
+
+    <!-- Calculator -->
+    <string name="calc_history">History</string>
+    <string name="calc_scientific">Sci</string>
+    <string name="calc_clear_history">Clear History</string>
+    <string name="calc_clear_history_msg">This will remove all unsaved calculation history entries. Saved workspace items will be kept.</string>
+    <string name="calc_copied">Copied to clipboard</string>
+    <string name="calc_saved_msg">Saved to Workspace</string>
+
+    <!-- Result Card -->
+    <string name="result_final_answer">Final Answer</string>
+    <string name="result_formula_used">Formula Used</string>
+    <string name="result_inputs">Input Values</string>
+    <string name="result_units">Units</string>
+    <string name="result_steps">Step-by-Step Explanation</string>
+
+    <!-- Workspace -->
+    <string name="workspace_tab_saved">Saved</string>
+    <string name="workspace_tab_formulas">Formulas</string>
+    <string name="workspace_tab_history">History</string>
+    <string name="workspace_empty_saved_title">No saved results yet</string>
+    <string name="workspace_empty_saved_msg">Tap Save on any calculation result card to keep it here for quick reference.</string>
+    <string name="workspace_empty_formulas_title">No custom formulas yet</string>
+    <string name="workspace_empty_formulas_msg">Create reusable multi-variable formulas in Formula Builder.</string>
+    <string name="workspace_empty_history_title">No calculation history</string>
+    <string name="workspace_empty_history_msg">Your recent calculations across Calcverse will appear here automatically.</string>
+
+    <!-- Settings -->
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_calculation">Calculation Preferences</string>
+    <string name="settings_data">Data &amp; Storage</string>
+    <string name="settings_about">About Calcverse</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_angle_unit">Default Angle Unit</string>
+    <string name="settings_precision">Decimal Precision</string>
+    <string name="settings_thousands_label">Format large numbers with commas</string>
+    <string name="settings_haptics_label">Enable tactile button feedback</string>
+    <string name="settings_clear_history_btn">Clear Calculation History</string>
+    <string name="settings_reset_favorites_btn">Reset Default Favorites</string>
+
+    <!-- AI & Scan -->
+    <string name="ai_tutor_placeholder">Ask any math, physics, or finance question…</string>
+    <string name="ai_scan_pick_photo">Choose Photo</string>
+    <string name="ai_scan_take_photo">Take Photo</string>
+    <string name="ai_scan_solve_btn">Analyze &amp; Solve</string>
+    <string name="ai_loading_msg">Thinking through the steps…</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Calcverse",
+  "description": "All-in-one scientific, engineering, financial, programming, and AI-powered calculator suite for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
